@@ -5,7 +5,7 @@ function HomePage() {
   return (
     <div className="page-card">
       <h2>Home</h2>
-      <p>Welcome to the homepage. This is a simple React Router setup.</p>
+      <p>This is where your landing page would be.</p>
     </div>
   );
 }
@@ -15,7 +15,7 @@ function AboutPage() {
   return (
     <div className="page-card">
       <h2>About</h2>
-      <p>This page contains information about the system or project.</p>
+      <p>Details about the website here...</p>
     </div>
   );
 }
@@ -25,7 +25,7 @@ function ContactPage() {
   return (
     <div className="page-card">
       <h2>Contact</h2>
-      <p>You can reach us via email or social platforms.</p>
+      <p>This would have the input fields such as email, contact number and so on...</p>
     </div>
   );
 }
