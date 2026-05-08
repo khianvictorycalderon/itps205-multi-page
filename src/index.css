@@ -16,3 +16,13 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 2rem 1rem 2rem;
+  font-size: 1rem;
+  background-color: rgb(48, 48, 255);
+}

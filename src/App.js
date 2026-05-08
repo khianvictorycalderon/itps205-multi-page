@@ -39,23 +39,29 @@ function NotFoundPage() {
 // Layout wrapper
 function DefaultLayout() {
   return (
-    <div className="content">
-      
-      <div>
+    <>
+      <nav className="navbar">
+        
+      </nav>
 
-        <p className="text-center">ITPS205 Finals Hands On Quiz 3</p>
-        <p className="text-center">by Khian Victory D. Calderon</p>
-        <p className="text-center">BSIT - 2A</p>
+      <div className="content">
+        
+        <div>
 
-        <hr/>
+          <p className="text-center">ITPS205 Finals Hands On Quiz 3</p>
+          <p className="text-center">by Khian Victory D. Calderon</p>
+          <p className="text-center">BSIT - 2A</p>
 
-        <div className="text-center">
-          <Outlet/>
+          <hr/>
+
+          <div className="text-center">
+            <Outlet/>
+          </div>
+
         </div>
 
       </div>
-
-    </div>
+    </>
   );
 }
 
