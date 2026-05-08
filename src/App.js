@@ -1,4 +1,4 @@
-import { BrowserRouter, Outlet, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Outlet, Routes, Route, Link } from "react-router-dom";
 
 // Home component
 function HomePage() {
@@ -38,10 +38,34 @@ function NotFoundPage() {
 
 // Layout wrapper
 function DefaultLayout() {
+
+  const NAVBAR_BUTTONS = [
+    {
+      label: "Home",
+      path: "/"
+    },
+    {
+      label: "About",
+      path: "/about"
+    },
+    {
+      label: "Contact",
+      path: "/contact"
+    }
+  ];
+
   return (
     <>
       <nav className="navbar">
-        
+        <div className="navbar-buttons-wrapper">
+          {NAVBAR_BUTTONS.map((item, index) => (
+            <Link
+              key={`${item.label}-${index}`}
+              to={item.path}
+              className="navbar-button"
+            >{item.label}</Link>
+          ))}
+        </div>
       </nav>
 
       <div className="content">
