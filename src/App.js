@@ -61,7 +61,7 @@ function DefaultLayout() {
     <>
       <nav className="navbar">
         <div className="navbar-inner">
-          <div className="logo">ITPS202 Multi Page - Khian Victory D. Calderon</div>
+          <div className="logo">ITPS205 Multi Page - Khian Victory D. Calderon</div>
 
           <div className="navbar-buttons-wrapper">
             {NAVBAR_BUTTONS.map((item, index) => (
